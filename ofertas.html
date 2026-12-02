@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas y Descuentos - AlexMusic</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/Logo1.0.jpg"><link rel="stylesheet" href="styles.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/multimedia.js" defer></script>
+</head>
+<body>
+    <div class="imagen-fondo"></div>
+
+    <!-- Cabecera -->
+    <header>
+        <div class="contenedor cabecera">
+            <a href="index.html" class="logo">
+                <img src="imagenes/Logo1.0.jpg" alt="AlexMusic - Inicio">
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="categorias.html">Categorías</a>
+                <a href="productos.html">Productos</a>
+                <a href="catalogos.html">Catálogo</a>
+                <a href="top-ventas.html">Top Ventas</a>
+                <a href="lanzamientos.html">Novedades</a>
+                <a href="ofertas.html">Ofertas</a>
+                <a href="reproductor.html">Reproductor</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="blog.html">Blog</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="registro.html">Registro</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="reclamos.html">Reclamos</a>
+                <a href="cotizador.html">Cotizador</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Marquesina promocional -->
+    <marquee class="marquesina-oferta" behavior="scroll" direction="left" scrollamount="6" aria-label="Aviso promocional">¡Gran Liquidación Musical! Aprovecha los descuentos exclusivos de temporada en instrumentos y audio profesional.</marquee>
+
+    <!-- Contenido principal -->
+    <main class="contenedor">
+
+        <!-- Banner de ofertas -->
+        <section class="banner-oferta">
+            <h2>¡Liquidación de Temporada en AlexMusic!</h2>
+            <p>Renueva tu estudio o banda con equipos de alta gama a precios increíbles por tiempo limitado.</p>
+            <a href="cotizador.html" class="boton">Cotiza tu producto aquí</a>
+        </section>
+
+        <!-- Barra lateral y listado -->
+        <div class="layout-ofertas">
+            
+            <aside class="barra-lateral seccion">
+                <h3>Filtrar Ofertas</h3>
+                <ul class="lista-lateral">
+                    <li><a href="catalogos.html#baterias">Baterías Acústicas</a></li>
+                    <li><a href="catalogos.html#audio-profesional">Consolas de Audio</a></li>
+                    <li><a href="catalogos.html#vinilos">Discos de Vinilo</a></li>
+                    <li><a href="catalogos.html#casetes-cds">Casetes y CDs</a></li>
+                </ul>
+                <h3>Atención al Cliente</h3>
+                <p>¿Tienes dudas sobre una promoción? Escríbenos desde nuestro formulario de contacto.</p>
+                <a href="contacto.html" class="boton">Ir a Contacto</a>
+            </aside>
+
+            <div class="lista-ofertas">
+                <section class="seccion">
+                    <h2>Productos en Promoción</h2>
+                    <p>Aprovecha nuestros descuentos directos en instrumentos y audio profesional en Arequipa.</p>
+                    
+                    <div class="contenedor-productos">
+                        <div class="caja-producto oferta">
+                            <span class="etiqueta">-S/ 400</span>
+                            <img src="imagenes/bateria-producto.jpg" alt="Batería Acústica Pro">
+                            <h3>Batería Acústica Pro</h3>
+                            <p class="precio-antes">Antes: S/ 2,899.00</p>
+                            <p class="precio">S/ 2,499.00</p>
+                            <div class="acciones-producto">
+                                <a href="cotizador.html?producto=0" class="boton">Cotizar Oferta</a>
+                                <a href="catalogos.html#baterias" class="boton boton-secundario">Ver ficha en catálogo</a>
+                            </div>                        
+                        </div>
+
+                        <div class="caja-producto oferta">
+                            <span class="etiqueta">20% OFF</span>
+                            <img src="imagenes/consola-producto.jpeg" alt="Consola de Audio">
+                            <h3>Consola de Audio 12 Canales</h3>
+                            <p class="precio-antes">Antes: S/ 1,500.00</p>
+                            <p class="precio">S/ 1,200.00</p>
+                            <div class="acciones-producto">
+                                <a href="cotizador.html?producto=12" class="boton">Cotizar Oferta</a>
+                                <a href="catalogos.html#audio-profesional" class="boton boton-secundario">Ver ficha en catálogo</a>
+                            </div>
+                        </div>
+
+                        <div class="caja-producto oferta">
+                            <span class="etiqueta">Colección</span>
+                            <img src="imagenes/vinil-producto.jpg" alt="Vinilo de Colección">
+                            <h3>Vinilo de Colección Clásico</h3>
+                            <p class="precio-antes">Antes: S/ 180.00</p>
+                            <p class="precio">S/ 120.00</p>
+                            <div class="acciones-producto">
+                               <a href="cotizador.html?producto=8" class="boton">Cotizar Oferta</a>
+                               <a href="catalogos.html#vinilos" class="boton boton-secundario">Ver ficha en catálogo</a>
+                            </div>
+                       </div>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="contenedor">
+            <h2><a href="contacto.html">Contacto</a></h2>
+            <p><a href="reclamos.html">Libro de Reclamaciones</a></p>
+            <p>Proyecto del curso - Taller de Programación Web</p>
+            <p>&copy; 2026 AlexMusic</p>
+            <div class="redes-sociales">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/facebook.svg" alt="Facebook de AlexMusic" class="icono-social">
+                </a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/instagram.svg" alt="Instagram de AlexMusic" class="icono-social">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

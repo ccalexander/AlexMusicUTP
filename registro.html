@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de clientes - AlexMusic</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/Logo1.0.jpg"><link rel="stylesheet" href="styles.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/multimedia.js" defer></script>
+    <script src="js/formularios.js" defer></script>
+</head>
+<body>
+    <div class="imagen-fondo"></div>
+
+    <!-- Cabecera -->
+    <header>
+        <div class="contenedor cabecera">
+            <a href="index.html" class="logo">
+                <img src="imagenes/Logo1.0.jpg" alt="AlexMusic - Inicio">
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="categorias.html">Categorías</a>
+                <a href="productos.html">Productos</a>
+                <a href="catalogos.html">Catálogo</a>
+                <a href="top-ventas.html">Top Ventas</a>
+                <a href="lanzamientos.html">Novedades</a>
+                <a href="ofertas.html">Ofertas</a>
+                <a href="reproductor.html">Reproductor</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="blog.html">Blog</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="registro.html">Registro</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="reclamos.html">Reclamos</a>
+                <a href="cotizador.html">Cotizador</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="seccion">
+            <h2>Registro de clientes</h2>
+            <p>Crea tu cuenta para recibir las ofertas y novedades de Alex Music. Los campos con * son obligatorios.</p>
+
+            <form action="#" method="post">
+
+                <!-- Datos personales -->
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    <div class="grupo-campos">
+
+                        <div class="campo">
+                            <label for="nombres">Nombres *</label>
+                            <input type="text" id="nombres" name="nombres" autocomplete="given-name" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="apellidos">Apellidos *</label>
+                            <input type="text" id="apellidos" name="apellidos" autocomplete="family-name" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="dni">DNI *</label>
+                            <input type="text" id="dni" name="dni" inputmode="numeric" maxlength="8" pattern="[0-9]{8}" title="El DNI tiene 8 dígitos" placeholder="8 dígitos" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="nacimiento">Fecha de nacimiento</label>
+                            <input type="date" id="nacimiento" name="nacimiento" autocomplete="bday">
+                        </div>
+
+                        <div class="campo">
+                            <label for="celular">Celular *</label>
+                            <input type="tel" id="celular" name="celular" maxlength="9" pattern="9[0-9]{8}" title="Ingresa 9 dígitos que empiecen con 9" placeholder="9XXXXXXXX" autocomplete="tel" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="departamento">Departamento *</label>
+                            <select id="departamento" name="departamento" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="lima">Lima</option>
+                                <option value="arequipa">Arequipa</option>
+                                <option value="cusco">Cusco</option>
+                                <option value="la-libertad">La Libertad</option>
+                                <option value="piura">Piura</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+
+                    </div>
+                </fieldset>
+
+                <!-- Datos de la cuenta -->
+                <fieldset>
+                    <legend>Datos de la cuenta</legend>
+                    <div class="grupo-campos">
+
+                        <div class="campo">
+                            <label for="email">Correo electrónico *</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="clave">Contraseña *</label>
+                            <input type="password" id="clave" name="clave" minlength="8" autocomplete="new-password" aria-describedby="ayuda-clave" required>
+                            <small id="ayuda-clave">Mínimo 8 caracteres.</small>
+                        </div>
+
+                    </div>
+                </fieldset>
+
+                <!-- Preferencias -->
+                <fieldset>
+                    <legend>Tus preferencias</legend>
+                    <div class="grupo-campos">
+
+                        <div class="campo ancho-completo" role="radiogroup" aria-labelledby="titulo-tipo">
+                            <p id="titulo-tipo" class="titulo-campo">Tipo de cliente *</p>
+                            <div class="opciones">
+                                <label><input type="radio" name="tipo-cliente" value="musico" required> Músico</label>
+                                <label><input type="radio" name="tipo-cliente" value="coleccionista"> Coleccionista</label>
+                                <label><input type="radio" name="tipo-cliente" value="profesional"> Profesional del audio</label>
+                            </div>
+                        </div>
+
+                        <div class="campo ancho-completo" role="group" aria-labelledby="titulo-intereses">
+                            <p id="titulo-intereses" class="titulo-campo">Categorías de tu interés</p>
+                            <div class="opciones">
+                                <label><input type="checkbox" name="intereses" value="baterias"> Baterías y percusión</label>
+                                <label><input type="checkbox" name="intereses" value="casetes-cd"> Casetes y CDs</label>
+                                <label><input type="checkbox" name="intereses" value="vinilos"> Discos de vinilo</label>
+                                <label><input type="checkbox" name="intereses" value="audio"> Equipo de audio profesional</label>
+                            </div>
+                        </div>
+
+                        <div class="campo ancho-completo">
+                            <label for="busqueda">¿Qué instrumento o equipo estás buscando?</label>
+                            <textarea id="busqueda" name="busqueda" rows="3"></textarea>
+                        </div>
+
+                    </div>
+                </fieldset>
+
+                <!-- Confirmaciones -->
+                <div class="opciones opciones-columna">
+                    <label><input type="checkbox" name="ofertas" value="si"> Quiero recibir ofertas y novedades por correo</label>
+                    <label><input type="checkbox" name="terminos" value="si" required> Acepto los términos y condiciones *</label>
+                </div>
+
+                <div class="botones-form">
+                    <button type="submit">Crear cuenta</button>
+                    <button type="reset">Limpiar formulario</button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="contenedor">
+            <h2><a href="contacto.html">Contacto</a></h2>
+            <p><a href="reclamos.html">Libro de Reclamaciones</a></p>
+            <p>Proyecto del curso - Taller de Programación Web</p>
+            <p>&copy; 2026 AlexMusic</p>
+            <div class="redes-sociales">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/facebook.svg" alt="Facebook de AlexMusic" class="icono-social">
+                </a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/instagram.svg" alt="Instagram de AlexMusic" class="icono-social">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

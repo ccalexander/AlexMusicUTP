@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizador - AlexMusic</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/Logo1.0.jpg"><link rel="stylesheet" href="styles.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/multimedia.js" defer></script>
+    <script src="js/datos.js" defer></script>
+    <script src="js/cotizador.js" defer></script>
+</head>
+<body>
+    <div class="imagen-fondo"></div>
+
+    <!-- Cabecera -->
+    <header>
+        <div class="contenedor cabecera">
+            <a href="index.html" class="logo">
+                <img src="imagenes/Logo1.0.jpg" alt="AlexMusic - Inicio">
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="categorias.html">Categorías</a>
+                <a href="productos.html">Productos</a>
+                <a href="catalogos.html">Catálogo</a>
+                <a href="top-ventas.html">Top Ventas</a>
+                <a href="lanzamientos.html">Novedades</a>
+                <a href="ofertas.html">Ofertas</a>
+                <a href="reproductor.html">Reproductor</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="blog.html">Blog</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="registro.html">Registro</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="reclamos.html">Reclamos</a>
+                <a href="cotizador.html">Cotizador</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- Banner con llamada a la acción -->
+        <section class="banner-oferta">
+            <h2>Arma tu cotización</h2>
+            <p>Elige productos, cantidades y forma de pago, y mira el total al instante.</p>
+            <a href="catalogos.html" class="boton">Ver catálogo completo</a>
+        </section>
+
+        <div class="layout-lateral">
+
+            <!-- Panel de datos -->
+            <section class="seccion panel-cotizador">
+                <h2>Tu pedido</h2>
+                <noscript><p>Activa JavaScript para usar el cotizador.</p></noscript>
+
+                <form id="form-cotizador" action="#" method="get">
+                    <div class="campo">
+                        <label for="producto">Producto</label>
+                        <select id="producto" name="producto"></select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="cantidad">Cantidad (1 a 20)</label>
+                        <input type="number" id="cantidad" name="cantidad" min="1" max="20" value="1">
+                    </div>
+
+                    <div class="botones-form">
+                        <button type="submit">Agregar</button>
+                        <button type="button" id="vaciar" class="boton-vaciar">Vaciar</button>
+                    </div>
+                </form>
+
+                <h3>Opciones</h3>
+                <div class="campo">
+                    <label for="pago">Forma de pago</label>
+                    <select id="pago" name="pago"></select>
+                </div>
+
+                <div class="opciones opciones-columna">
+                    <label><input type="checkbox" id="envio" name="envio"> Envío a domicilio (S/ 25, gratis desde S/ 1,000)</label>
+                    <label><input type="checkbox" id="garantia" name="garantia"> Garantía extendida (8 %)</label>
+                </div>
+            </section>
+
+            <!-- Resultados -->
+            <section class="seccion contenido-lateral">
+                <h2>Tu cotización</h2>
+                <div id="aviso-cotizacion"></div>
+
+                <div class="tabla-scroll">
+                    <table id="tabla-cotizacion" class="tabla-lineas" aria-label="Productos de la cotización">
+                        <thead>
+                            <tr>
+                                <th>Producto</th>
+                                <th>Precio</th>
+                                <th>Cant.</th>
+                                <th>Subtotal</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+
+                <h3>Resumen</h3>
+                <div class="tabla-scroll">
+                    <table id="tabla-resumen" class="tabla-resumen" aria-label="Resumen de montos">
+                        <tbody></tbody>
+                    </table>
+                </div>
+
+                <p id="extras" class="extras"></p>
+
+                <div class="botones-form">
+                    <button type="button" id="finalizar" class="boton-accion">Finalizar cotización</button>
+                    <a href="contacto.html" class="boton boton-secundario">Consultar por contacto</a>
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="contenedor">
+            <h2><a href="contacto.html">Contacto</a></h2>
+            <p><a href="reclamos.html">Libro de Reclamaciones</a></p>
+            <p>Proyecto del curso - Taller de Programación Web</p>
+            <p>&copy; 2026 AlexMusic</p>
+            <div class="redes-sociales">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/facebook.svg" alt="Facebook de AlexMusic" class="icono-social">
+                </a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/instagram.svg" alt="Instagram de AlexMusic" class="icono-social">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novedades y Lanzamientos - AlexMusic</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/Logo1.0.jpg"><link rel="stylesheet" href="styles.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/multimedia.js" defer></script>
+    <script src="js/datos.js" defer></script>
+    <script src="js/modal.js" defer></script>
+    <script src="js/lanzamientos.js" defer></script>
+</head>
+<body>
+    <div class="imagen-fondo"></div>
+
+    <!-- Cabecera -->
+    <header>
+        <div class="contenedor cabecera">
+            <a href="index.html" class="logo">
+                <img src="imagenes/Logo1.0.jpg" alt="AlexMusic - Inicio">
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="categorias.html">Categorías</a>
+                <a href="productos.html">Productos</a>
+                <a href="catalogos.html">Catálogo</a>
+                <a href="top-ventas.html">Top Ventas</a>
+                <a href="lanzamientos.html">Novedades</a>
+                <a href="ofertas.html">Ofertas</a>
+                <a href="reproductor.html">Reproductor</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="blog.html">Blog</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="registro.html">Registro</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="reclamos.html">Reclamos</a>
+                <a href="cotizador.html">Cotizador</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- Banner principal -->
+        <section class="banner-oferta">
+            <h2>Novedades y Ediciones Especiales</h2>
+            <p>Nuevos ingresos en vinilos prensados de colección, baterías electrónicas y equipamiento de estudio en Arequipa.</p>
+            <a href="catalogos.html" class="boton">Explorar catálogo completo</a>
+        </section>
+
+        <!-- Carrusel horizontal -->
+        <section class="seccion">
+            <div class="carrusel-cabecera">
+                <div>
+                    <h2>Ingresos Recientes</h2>
+                    <p id="estado-carrusel">Desliza o usa los botones para explorar los lanzamientos.</p>
+                </div>
+                <div class="carrusel-botones">
+                    <button type="button" id="btn-carrusel-ant" class="btn-control" aria-label="Desplazar carrusel a la izquierda">◀</button>
+                    <button type="button" id="btn-carrusel-sig" class="btn-control" aria-label="Desplazar carrusel a la derecha">▶</button>
+                </div>
+            </div>
+
+            <noscript><p>Activa JavaScript para explorar el carrusel interactivo de novedades.</p></noscript>
+
+            <div id="carrusel-lanzamientos" class="carrusel-pista" tabindex="0" aria-label="Carrusel de nuevos lanzamientos"></div>
+        </section>
+
+        <!-- Secciones editoriales -->
+        <div class="grid-editorial">
+
+            <section class="seccion">
+                <h2>Selección de la Semana</h2>
+                <p>Equipos recomendados por nuestro equipo técnico por su fidelidad y respuesta acústica.</p>
+                <div id="editorial-semana" class="lista-editorial"></div>
+            </section>
+
+            <section class="seccion">
+                <h2>Edición Limitada</h2>
+                <p>Piezas de tiraje reducido y prensajes especiales disponibles hasta agotar stock.</p>
+                <div id="editorial-limitada" class="lista-editorial"></div>
+            </section>
+
+        </div>
+
+        <!-- Próximos ingresos -->
+        <section class="seccion">
+            <h2>Próximos Ingresos en Tienda</h2>
+            <p>Consulta las fechas estimadas de llegada a nuestro local en Arequipa y reserva tu unidad desde el formulario de contacto.</p>
+            <div class="tabla-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Categoría</th>
+                            <th>Formato / Destacado</th>
+                            <th>Llegada Estimada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Prensaje Especial Rock Peruano (180g)</td>
+                            <td>Discos de vinilo</td>
+                            <td>Doble LP remasterizado</td>
+                            <td>Primera semana del próximo mes</td>
+                        </tr>
+                        <tr>
+                            <td>Interface de Audio USB 4 Entradas</td>
+                            <td>Audio profesional</td>
+                            <td>24-bit / 192 kHz</td>
+                            <td>Quincena del próximo mes</td>
+                        </tr>
+                        <tr>
+                            <td>Set de Platillos Serie Estudio</td>
+                            <td>Baterías</td>
+                            <td>Aleación B20 martillada</td>
+                            <td>Fin de mes</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="contenedor">
+            <h2><a href="contacto.html">Contacto</a></h2>
+            <p><a href="reclamos.html">Libro de Reclamaciones</a></p>
+            <p>Proyecto del curso - Taller de Programación Web</p>
+            <p>&copy; 2026 AlexMusic</p>
+            <div class="redes-sociales">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/facebook.svg" alt="Facebook de AlexMusic" class="icono-social">
+                </a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/instagram.svg" alt="Instagram de AlexMusic" class="icono-social">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

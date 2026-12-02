@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproductor de Muestras - AlexMusic</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/Logo1.0.jpg"><link rel="stylesheet" href="styles.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/multimedia.js" defer></script>
+    <script src="js/reproductor.js" defer></script>
+</head>
+<body>
+    <div class="imagen-fondo"></div>
+
+    <!-- Cabecera -->
+    <header>
+        <div class="contenedor cabecera">
+            <a href="index.html" class="logo">
+                <img src="imagenes/Logo1.0.jpg" alt="AlexMusic - Inicio">
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="categorias.html">Categorías</a>
+                <a href="productos.html">Productos</a>
+                <a href="catalogos.html">Catálogo</a>
+                <a href="top-ventas.html">Top Ventas</a>
+                <a href="lanzamientos.html">Novedades</a>
+                <a href="ofertas.html">Ofertas</a>
+                <a href="reproductor.html">Reproductor</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="blog.html">Blog</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="registro.html">Registro</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="reclamos.html">Reclamos</a>
+                <a href="cotizador.html">Cotizador</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- Banner principal -->
+        <section class="banner-oferta">
+            <h2>Estudio de Prueba AlexMusic</h2>
+            <p>Escucha muestras reales de nuestras consolas, baterías acústicas y formatos analógicos antes de elegir tu equipo.</p>
+            <a href="cotizador.html" class="boton">Cotizar equipo probado</a>
+        </section>
+
+        <div class="layout-lateral">
+
+            <!-- Barra lateral: filtros y resumen -->
+            <aside class="seccion barra-lateral" aria-label="Filtros y resumen de audio">
+                <h3>Filtrar por categoría</h3>
+                <div id="filtros-audio" class="opciones opciones-columna"></div>
+
+                <h3>Actividad</h3>
+                <ul id="resumen-audio" class="resumen-lista"></ul>
+
+                <a href="productos.html" class="boton">Ver video y productos</a>
+            </aside>
+
+            <!-- Reproductor y lista de pistas -->
+            <section class="seccion contenido-lateral">
+                <h2>Reproductor de Muestras</h2>
+                <noscript><p>Activa JavaScript para usar el reproductor interactivo.</p></noscript>
+
+                <!-- Panel activo -->
+                <div class="reproductor-panel">
+                    <div class="reproductor-cabecera">
+                        <img id="pista-imagen" src="imagenes/consola-producto.jpeg" alt="Carátula de la pista actual">
+                        <div class="reproductor-meta">
+                            <span id="pista-categoria" class="etiqueta-categoria">Audio profesional</span>
+                            <h3 id="pista-titulo">Prueba de Consola 12 Canales</h3>
+                            <p id="pista-equipo">Equipo: Consola de Audio 12 Canales</p>
+                            <p id="pista-tiempo" class="tiempo-audio">0:00 / --:--</p>
+                        </div>
+                    </div>
+
+                    <!-- Onda visual generada por DOM -->
+                    <div id="onda-visual" class="onda-visual" aria-hidden="true"></div>
+
+                    <!-- Barra de progreso -->
+                    <div class="progreso-contenedor">
+                        <label for="barra-progreso" class="solo-lectura">Progreso de reproducción</label>
+                        <input type="range" id="barra-progreso" min="0" max="100" value="0" step="0.5">
+                    </div>
+
+                    <!-- Botones de control y volumen -->
+                    <div class="reproductor-controles">
+                        <div class="botones-reproduccion">
+                            <button type="button" id="btn-anterior" class="btn-control" aria-label="Pista anterior">⏮</button>
+                            <button type="button" id="btn-play" class="btn-control btn-play-principal" aria-label="Reproducir">▶</button>
+                            <button type="button" id="btn-siguiente" class="btn-control" aria-label="Pista siguiente">⏭</button>
+                        </div>
+
+                        <div class="control-volumen">
+                            <button type="button" id="btn-silencio" class="btn-control" aria-label="Silenciar">🔊</button>
+                            <label for="control-volumen" class="solo-lectura">Volumen</label>
+                            <input type="range" id="control-volumen" min="0" max="1" step="0.05" value="0.8">
+                            <span id="valor-volumen" class="valor-volumen">80%</span>
+                        </div>
+                    </div>
+
+                    <p id="error-reproductor" class="audio-error" hidden>No se pudo cargar el archivo de audio seleccionado.</p>
+                    <audio id="audio-principal" preload="metadata"></audio>
+                </div>
+
+                <!-- Lista de pistas -->
+                <h3>Lista de reproducción</h3>
+                <p id="estado-playlist">Cargando pistas...</p>
+                <div id="lista-pistas" class="lista-pistas"></div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="contenedor">
+            <h2><a href="contacto.html">Contacto</a></h2>
+            <p><a href="reclamos.html">Libro de Reclamaciones</a></p>
+            <p>Proyecto del curso - Taller de Programación Web</p>
+            <p>&copy; 2026 AlexMusic</p>
+            <div class="redes-sociales">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/facebook.svg" alt="Facebook de AlexMusic" class="icono-social">
+                </a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/instagram.svg" alt="Instagram de AlexMusic" class="icono-social">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

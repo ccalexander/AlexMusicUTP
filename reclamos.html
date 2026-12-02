@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libro de Reclamaciones - AlexMusic</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/Logo1.0.jpg"><link rel="stylesheet" href="styles.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/multimedia.js" defer></script>
+    <script src="js/formularios.js" defer></script>
+</head>
+<body>
+    <div class="imagen-fondo"></div>
+
+    <!-- Cabecera -->
+    <header>
+        <div class="contenedor cabecera">
+            <a href="index.html" class="logo">
+                <img src="imagenes/Logo1.0.jpg" alt="AlexMusic - Inicio">
+            </a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="categorias.html">Categorías</a>
+                <a href="productos.html">Productos</a>
+                <a href="catalogos.html">Catálogo</a>
+                <a href="top-ventas.html">Top Ventas</a>
+                <a href="lanzamientos.html">Novedades</a>
+                <a href="ofertas.html">Ofertas</a>
+                <a href="reproductor.html">Reproductor</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="blog.html">Blog</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="registro.html">Registro</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="reclamos.html">Reclamos</a>
+                <a href="cotizador.html">Cotizador</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="seccion">
+            <h2>Libro de Reclamaciones</h2>
+            <p>Si tienes una disconformidad con un producto, un servicio o nuestra atención, regístrala aquí. Responderemos a tu correo en un máximo de 30 días calendario. Los campos con * son obligatorios.</p>
+
+            <form action="#" method="post">
+
+                <!-- Datos del proveedor -->
+                <fieldset>
+                    <legend>Datos del proveedor</legend>
+                    <p><strong>Razón social:</strong> Alex Music</p>
+                    <p><strong>RUC:</strong> 00000000000</p>
+                    <p><strong>Dirección:</strong> Av. Ejemplo 123</p>
+                </fieldset>
+
+                <!-- Identificación del consumidor -->
+                <fieldset>
+                    <legend>Identificación del consumidor</legend>
+                    <div class="grupo-campos">
+
+                        <div class="campo ancho-completo">
+                            <label for="nombre">Nombre completo *</label>
+                            <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="tipo-documento">Tipo de documento *</label>
+                            <select id="tipo-documento" name="tipo-documento" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="dni">DNI</option>
+                                <option value="ce">Carné de extranjería</option>
+                                <option value="pasaporte">Pasaporte</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="documento">Número de documento *</label>
+                            <input type="text" id="documento" name="documento" required>
+                        </div>
+
+                        <div class="campo ancho-completo">
+                            <label for="domicilio">Domicilio *</label>
+                            <input type="text" id="domicilio" name="domicilio" autocomplete="street-address" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+                        </div>
+
+                        <div class="campo">
+                            <label for="email">Correo electrónico *</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+
+                    </div>
+                </fieldset>
+
+                <!-- Identificación del bien contratado -->
+                <fieldset>
+                    <legend>Identificación del bien contratado</legend>
+                    <div class="grupo-campos">
+
+                        <div class="campo ancho-completo" role="radiogroup" aria-labelledby="titulo-bien">
+                            <p id="titulo-bien" class="titulo-campo">¿Sobre qué es tu reclamo? *</p>
+                            <div class="opciones">
+                                <label><input type="radio" name="tipo-bien" value="producto" required> Producto</label>
+                                <label><input type="radio" name="tipo-bien" value="servicio"> Servicio</label>
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <label for="bien">Producto o servicio *</label>
+                            <input type="text" id="bien" name="bien" placeholder="Ej.: Batería Acústica Pro" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="monto">Monto reclamado (S/)</label>
+                            <input type="number" id="monto" name="monto" min="0" step="0.01" placeholder="0.00">
+                        </div>
+
+                    </div>
+                </fieldset>
+
+                <!-- Detalle de la reclamación -->
+                <fieldset>
+                    <legend>Detalle de la reclamación</legend>
+                    <div class="grupo-campos">
+
+                        <div class="campo ancho-completo" role="radiogroup" aria-labelledby="titulo-tipo" aria-describedby="ayuda-tipo">
+                            <p id="titulo-tipo" class="titulo-campo">Tipo *</p>
+                            <div class="opciones">
+                                <label><input type="radio" name="tipo" value="reclamo" required> Reclamo</label>
+                                <label><input type="radio" name="tipo" value="queja"> Queja</label>
+                            </div>
+                            <small id="ayuda-tipo">Reclamo: disconformidad con el producto o servicio. Queja: malestar con la atención al público.</small>
+                        </div>
+
+                        <div class="campo">
+                            <label for="fecha">Fecha del reclamo *</label>
+                            <input type="date" id="fecha" name="fecha" required>
+                        </div>
+
+                        <div class="campo ancho-completo">
+                            <label for="detalle">Detalle *</label>
+                            <textarea id="detalle" name="detalle" rows="5" required></textarea>
+                        </div>
+
+                        <div class="campo ancho-completo">
+                            <label for="pedido">Pedido del consumidor *</label>
+                            <textarea id="pedido" name="pedido" rows="3" placeholder="¿Qué solución esperas?" required></textarea>
+                        </div>
+
+                    </div>
+                </fieldset>
+
+                <!-- Confirmación -->
+                <div class="opciones opciones-columna">
+                    <label><input type="checkbox" name="veracidad" value="si" required> Declaro que la información ingresada es verdadera *</label>
+                </div>
+
+                <div class="botones-form">
+                    <button type="submit">Enviar reclamo</button>
+                    <button type="reset">Limpiar formulario</button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="contenedor">
+            <h2><a href="contacto.html">Contacto</a></h2>
+            <p><a href="reclamos.html">Libro de Reclamaciones</a></p>
+            <p>Proyecto del curso - Taller de Programación Web</p>
+            <p>&copy; 2026 AlexMusic</p>
+            <div class="redes-sociales">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/facebook.svg" alt="Facebook de AlexMusic" class="icono-social">
+                </a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/instagram.svg" alt="Instagram de AlexMusic" class="icono-social">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
